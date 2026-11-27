@@ -1,30 +1,30 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11110f"><meta name="description" content="Five original, interactive concept websites exploring premium 3D design in the browser.">
-  <title>Five Worlds — an interactive web portfolio</title><link rel="stylesheet" href="shared.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10100f"><meta name="description" content="Five original cinematic web experiences made with Three.js, HTML, CSS and JavaScript.">
+  <title>Five Worlds — K / Studio</title><link rel="stylesheet" href="shared.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+  <script type="module" src="shared.js"></script>
 </head>
-<body class="index-page">
-  <header class="topbar"><a class="wordmark" href="index.html">K / STUDIO</a><span class="top-note">INDEPENDENT WEB EXPERIENCES · 2026</span><a class="top-link" href="#worlds">EXPLORE <span>↘</span></a></header>
+<body class="home-page" data-scene="home">
+  <header class="nav"><a href="index.html" class="brand">K<span>/</span>S</a><span class="nav-center">INDEPENDENT DIGITAL WORLDS&nbsp; / &nbsp;2026</span><a class="nav-out" href="#worlds">SCROLL TO EXPLORE <b>↓</b></a></header>
   <main>
-    <section class="index-hero">
-      <div class="hero-kicker"><i></i> A COLLECTION OF FIVE DIGITAL WORLDS <span>01 — 05</span></div>
-      <h1>Ideas, given<br><em>another dimension.</em></h1>
-      <div class="hero-foot"><p>Five original concepts where atmosphere, motion, and useful interaction meet. Made for the browser, with care.</p><a href="#worlds" class="circle-link" aria-label="Explore the projects">↓</a></div>
-      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring"></div><div class="hero-sphere"></div><span>FORM / LIGHT / MOTION</span></div>
+    <section class="home-hero">
+      <div class="hero-copy"><div class="eyebrow"><i></i> A PORTFOLIO OF INTERACTIVE EXPERIENCES</div><h1>Worlds with<br>a <em>little wonder.</em></h1><div class="hero-bottom"><p>Five original websites. One curious mind. Made to be moved through, not just looked at.</p><a class="round-arrow" href="#worlds" aria-label="Explore projects">↘</a></div></div>
+      <div class="hero-art"><canvas class="scene-canvas" aria-label="A floating chrome and violet 3D sculpture"></canvas><span class="scene-note">01—05&nbsp;&nbsp; FORM STUDY</span><span class="hero-coordinate">18° 31′ N<br>73° 51′ E</span></div>
+      <div class="scroll-cue"><span></span> KEEP GOING</div>
     </section>
-    <section id="worlds" class="worlds-section">
-      <div class="section-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>Five ways to explore.</h2></div><span class="section-count">SELECT A WORLD&nbsp; ↗</span></div>
-      <div class="world-grid">
-        <a class="world-card card-serein" href="serein.html"><div class="card-art"><div class="mini-bottle"><b></b></div><span class="art-label">EAU DE PARFUM · 01</span></div><div class="card-meta"><span>01 / COMMERCE</span><span>SCENT, IN FORM ↗</span></div><h3>Serein</h3><p>A fragrance, in its own quiet orbit.</p></a>
-        <a class="world-card card-isola" href="isola.html"><div class="card-art"><div class="mini-island"><i></i><b></b></div><span class="art-label">36° 12′ N · 14° 06′ E</span></div><div class="card-meta"><span>02 / DESTINATION</span><span>FIND YOUR COVE ↗</span></div><h3>Isola</h3><p>A slower way to find the shoreline.</p></a>
-        <a class="world-card card-morrow" href="morrow.html"><div class="card-art"><div class="mini-sculpture"><i></i><b></b><em></em></div><span class="art-label">FORM STUDY Nº 04</span></div><div class="card-meta"><span>03 / CREATIVE STUDIO</span><span>SELECTED WORK ↗</span></div><h3>Morrow</h3><p>Identity, image, and digital matter.</p></a>
-        <a class="world-card card-orbit" href="orbit.html"><div class="card-art"><div class="mini-planet"><i></i><b></b></div><span class="art-label">EXOPLANET ARCHIVE · 09</span></div><div class="card-meta"><span>04 / EXPLORER</span><span>ENTER THE SYSTEM ↗</span></div><h3>Orbit / 09</h3><p>Small worlds, discovered at your pace.</p></a>
-        <a class="world-card card-casa" href="casa.html"><div class="card-art"><div class="mini-room"><i></i><b></b><em></em></div><span class="art-label">CASA FORMA · RESIDENCE 01</span></div><div class="card-meta"><span>05 / INTERIORS</span><span>MAKE IT YOURS ↗</span></div><h3>Casa Forma</h3><p>A room shaped by light and material.</p></a>
-      </div>
+    <section id="worlds" class="project-index-section">
+      <div class="section-intro"><span class="eyebrow">SELECTED EXPERIMENTS&nbsp; / &nbsp;01—05</span><p>Each world has its own rules.<br>Take your time in there.</p></div>
+      <a class="index-project" href="serein.html"><span class="index-number">01</span><span class="index-title">Serein</span><span class="index-type">OBJECT / FRAGRANCE</span><span class="index-desc">A scent shaped by the hour after rain.</span><span class="index-arrow">↗</span></a>
+      <a class="index-project" href="isola.html"><span class="index-number">02</span><span class="index-title">Isola</span><span class="index-type">PLACE / TRAVEL</span><span class="index-desc">A field guide to the slower coast.</span><span class="index-arrow">↗</span></a>
+      <a class="index-project" href="morrow.html"><span class="index-number">03</span><span class="index-title">Morrow</span><span class="index-type">PRACTICE / DESIGN</span><span class="index-desc">An independent creative practice.</span><span class="index-arrow">↗</span></a>
+      <a class="index-project" href="orbit.html"><span class="index-number">04</span><span class="index-title">Orbit / 09</span><span class="index-type">ARCHIVE / SCIENCE FICTION</span><span class="index-desc">A small atlas of other worlds.</span><span class="index-arrow">↗</span></a>
+      <a class="index-project" href="casa.html"><span class="index-number">05</span><span class="index-title">Casa Forma</span><span class="index-type">SPACE / INTERIORS</span><span class="index-desc">A home composed around afternoon light.</span><span class="index-arrow">↗</span></a>
+      <div class="index-end"><span>FIVE STUDIES IN FORM & FEELING</span><span>MADE FOR THE OPEN WEB&nbsp; ↗</span></div>
     </section>
-    <section class="closing-note"><span class="eyebrow">BUILT TO BE OPENED</span><p>Crafted with <em>HTML, CSS & JavaScript.</em><br>Made with curiosity. Shared freely.</p><a href="#top">BACK TO THE BEGINNING ↑</a></section>
+    <section class="home-manifesto"><span class="eyebrow">A NOTE ON THE MAKING</span><p>Good movement gives<br>a place <em>its own pulse.</em></p><span class="manifesto-foot">BUILT WITH THREE.JS · HTML · CSS · JAVASCRIPT</span></section>
   </main>
-  <footer class="site-footer"><span>© 2026 K / STUDIO</span><span>FIVE WORLDS · AN INTERACTIVE PORTFOLIO</span><span>DESIGNED FOR THE WEB</span></footer>
+  <footer class="footer"><a href="index.html">K/S</a><span>FIVE WORLDS · AN INTERACTIVE PORTFOLIO</span><span>© 2026</span></footer>
 </body></html>
